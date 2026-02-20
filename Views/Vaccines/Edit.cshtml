@@ -1,0 +1,42 @@
+﻿@model WebApplication2.Models.VaccinesModel
+
+<form asp-action="Edit" method="post">
+  <input type="hidden" asp-for="VaccineId" />
+
+    <div asp-validation-summary="All"></div>
+
+    <label>Vaccine Name</label>
+    <input asp-for="VaccineName" />
+    <span asp-validation-for="VaccineName"></span>
+
+    <label>Description</label>
+    <input asp-for="Description" />
+
+    <label>Doses</label>
+    <input asp-for="DosesCount" />
+
+    <label>Age</label>
+    <input asp-for="Age" />
+
+    <label>Side Effects</label>
+    <input asp-for="SideEffects" />
+
+    <label>Max Delay Days</label>
+    <input asp-for="MaxDelayDays" />
+
+    <button type="submit">Save</button>
+    <label>Current Stock</label>
+    <input asp-for="CurrentStock" />
+
+    <label>Minimum Required</label>
+    <input asp-for="MinimumRequired" />
+
+    <label>Expiry Date</label>
+    <input asp-for="ExpiryDate" type="date" />
+
+
+</form>
+
+<a asp-controller="Dashboard" asp-action="Index" class="btn btn-secondary">
+    Back to Dashboard
+</a>

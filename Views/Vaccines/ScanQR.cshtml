@@ -1,0 +1,23 @@
+﻿<h2>Scan Child QR Code</h2>
+
+<video id="preview" style="width:300px;"></video>
+
+<p id="result"></p>
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+
+<script>
+    const qr = new Html5Qrcode("preview");
+
+    qr.start(
+        { facingMode: "environment" },
+        { fps: 10, qrbox: 250 },
+        qrCodeMessage => {
+            document.getElementById("result").innerText = qrCodeMessage;
+
+            // مثال: QR يحتوي ChildId
+            window.location.href =
+                `/Child/Profile?id=${qrCodeMessage}`;
+        }
+    );
+</script>

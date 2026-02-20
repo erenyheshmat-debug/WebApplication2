@@ -1,0 +1,35 @@
+﻿<h2>Settings</h2>
+
+<hr />
+
+<div>
+
+    <!-- تعديل بيانات -->
+    <a asp-controller="Account" asp-action="EditProfile" class="btn btn-primary">
+        Edit Profile
+    </a>
+
+    <br /><br />
+
+    <!-- تغيير الباسورد -->
+    <a asp-controller="Account" asp-action="ChangePassword" class="btn btn-warning">
+        Change Password
+    </a>
+
+    <br /><br />
+
+    <!-- Logout -->
+    <form asp-controller="Dashboard" asp-action="Logout" method="post">
+        <button type="submit" class="btn btn-danger">
+            Logout
+        </button>
+    </form>
+
+    <br />
+
+    <!-- رجوع للداشبورد -->
+    <a asp-controller="Dashboard" asp-action="Index" class="btn btn-secondary">
+        Back to Dashboard
+    </a>
+
+</div>

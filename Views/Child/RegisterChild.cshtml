@@ -1,0 +1,33 @@
+﻿@model WebApplication2.Models.ChildModel
+
+
+<h2>Register Child</h2>
+
+<form asp-action="RegisterChild" method="post">
+    <div>
+        <label>First Name</label>
+        <input asp-for="FirstName" />
+    </div>
+    <div>
+        <label>Last Name</label>
+        <input asp-for="LastName" />
+    </div>
+    <div>
+        <label>Birth Date</label>
+        <input asp-for="Birth_date" type="date" />
+    </div>
+    <div>
+        <label>Gender</label>
+        <input asp-for="Gender" />
+    </div>
+    <div>
+        <label>Weight</label>
+        <input asp-for="CurrentWeight" />
+    </div>
+    <div>
+        <label>Height</label>
+        <input asp-for="CurrentHeight" />
+    </div>
+
+    <button type="submit">Save Child</button>
+</form>

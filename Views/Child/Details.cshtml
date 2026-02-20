@@ -1,0 +1,38 @@
+﻿@model WebApplication2.Models.ChildModel
+
+<h2>Child Profile</h2>
+
+<h3>Child Info</h3>
+
+<p>First Name: @Model.FirstName</p>
+<p>Last Name: @Model.LastName</p>
+<p>Mother Name: @Model.MotherName</p>
+<p>Birth Date: @Model.Birth_date.ToShortDateString()</p>
+<p>Gender: @Model.Gender</p>
+<p>Weight: @Model.CurrentWeight</p>
+<p>Height: @Model.CurrentHeight</p>
+
+<hr />
+
+<h3>Vaccine Schedule</h3>
+
+<table border="1">
+
+    <tr>
+        <th>Vaccine</th>
+        <th>Dose</th>
+        <th>Due Date</th>
+        <th>Status</th>
+    </tr>
+
+    @foreach (var v in Model.VaccineSchedules)
+    {
+        <tr>
+            <td>@v.Vaccine.VaccineName</td>
+            <td>@v.DoseNumber</td>
+            <td>@v.DueDate.ToShortDateString()</td>
+            <td>@v.Status</td>
+        </tr>
+    }
+
+</table>

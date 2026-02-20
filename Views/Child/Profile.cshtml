@@ -1,0 +1,13 @@
+﻿@model ChildModel
+
+<h2>@Model.FirstName</h2>
+
+<table>
+	@foreach (var v in Model.VaccineSchedules)
+	{
+		<tr>
+			<td>@v.Vaccine.VaccineName</td>
+			<td>@v.Status</td>
+		</tr>
+	}
+</table>

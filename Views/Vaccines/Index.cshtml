@@ -1,0 +1,32 @@
+﻿@model IEnumerable<WebApplication2.Models.VaccinesModel>
+
+<h2>Vaccine Inventory</h2>
+
+<a asp-action="Add">Add New Vaccine</a>
+
+<table border="1">
+    <tr>
+        <th>Vaccine Type</th>
+        <th>Current Stock</th>
+        <th>Minimum Required</th>
+        <th>Expiry Date</th>
+        <th>Status</th>
+        <th>Actions</th>
+    </tr>
+
+    @foreach (var v in Model)
+    {
+        <tr>
+            <td>@v.VaccineName</td>
+            <td>@v.CurrentStock</td>
+            <td>@v.MinimumRequired</td>
+            <td>@v.ExpiryDate.ToShortDateString()</td>
+            <td>@v.Status</td>
+
+            <td>
+                <a asp-action="Edit" asp-route-id="@v.VaccineId">Edit</a> |
+                <a asp-action="Delete" asp-route-id="@v.VaccineId">Delete</a>
+            </td>
+        </tr>
+    }
+</table>

@@ -1,0 +1,34 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h2>Dashboard</h2>
+
+<div style="display:flex; gap:20px; flex-wrap:wrap;">
+
+    <!-- زرار التطعيمات -->
+    <a asp-controller="Vaccines" asp-action="Index">
+        <button style="padding:15px;">التطعيمات</button>
+    </a>
+
+    <!-- زرار اضافة تطعيم -->
+    <a asp-controller="Vaccines" asp-action="Add">
+        <button style="padding:15px;">Add Vaccine</button>
+    </a>
+
+    <!-- زرار QR -->
+    <a asp-controller="Vaccines" asp-action="ScanQR">
+        <button style="padding:15px;">مسح QR</button>
+    </a>
+
+    <!-- زرار الاعدادات -->
+    <a asp-controller="Dashboard" asp-action="Settings">
+        <button style="padding:15px;">Settings</button>
+    </a>
+
+    <!-- Logout -->
+    <a asp-controller="Dashboard" asp-action="Logout">
+        <button style="padding:15px;">Logout</button>
+    </a>
+
+</div>

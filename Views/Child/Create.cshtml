@@ -1,0 +1,38 @@
+﻿@model WebApplication2.Models.ChildModel
+
+<h2>Add Child</h2>
+
+<form asp-action="Create" method="post">
+
+    <!-- اظهار اخطاء validation -->
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <label>First Name</label>
+    <input asp-for="FirstName" class="form-control" />
+
+    <label>Last Name</label>
+    <input asp-for="LastName" class="form-control" />
+
+    <label>Mother Name</label>
+    <input asp-for="MotherName" class="form-control" />
+
+    <label>Birth Date</label>
+    <input asp-for="Birth_date" type="date" class="form-control" />
+
+    <label>Birth Place</label>
+    <input asp-for="Birth_place" class="form-control" />
+
+    <label>Gender</label>
+    <input asp-for="Gender" class="form-control" />
+
+    <label>National ID</label>
+    <input asp-for="National_id" class="form-control" />
+
+    <label>Health Card Number</label>
+    <input asp-for="Health_card_number" class="form-control" />
+
+    <label>Current Weight</label>
+    <input asp-for="CurrentWeight" class="form-control" />
+
+    <label>Current Heigh
+ </form>
